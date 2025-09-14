@@ -18,7 +18,6 @@ const navLinks = [
   { href: '/community', label: 'Community' },
   { href: '/retreats', label: 'Retreats' },
   { href: '/pricing', label: 'Pricing' },
-  { href: '/video-generator', label: 'Video Generator' },
 ];
 
 export function Header() {
