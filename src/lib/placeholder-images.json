@@ -68,24 +68,6 @@
       "imageHint": "yoga relax"
     },
     {
-      "id": "article-1",
-      "description": "A healthy meal with fresh vegetables.",
-      "imageUrl": "https://picsum.photos/seed/yogafood/400/250",
-      "imageHint": "healthy food"
-    },
-    {
-      "id": "article-2",
-      "description": "A minimalist home yoga space.",
-      "imageUrl": "https://picsum.photos/seed/yogaspace/400/250",
-      "imageHint": "yoga space"
-    },
-    {
-      "id": "article-3",
-      "description": "A person practicing mindfulness outdoors.",
-      "imageUrl": "https://picsum.photos/seed/yogamindful/400/250",
-      "imageHint": "mindfulness meditation"
-    },
-    {
       "id": "instructor-1",
       "description": "Profile picture of a yoga instructor.",
       "imageUrl": "https://picsum.photos/seed/instructor1/100/100",
@@ -132,6 +114,42 @@
       "description": "A collection of seated yoga poses for flexibility.",
       "imageUrl": "https://picsum.photos/seed/seatedposes/1000/600",
       "imageHint": "yoga flexibility"
+    },
+    {
+      "id": "article-beginner-tips",
+      "description": "A person on a yoga mat ready to start.",
+      "imageUrl": "https://picsum.photos/seed/yogabeginner/400/250",
+      "imageHint": "yoga beginner"
+    },
+    {
+      "id": "article-mindfulness",
+      "description": "A serene landscape that evokes a sense of peace and mindfulness.",
+      "imageUrl": "https://picsum.photos/seed/mindfulnessdaily/400/250",
+      "imageHint": "serene landscape"
+    },
+    {
+      "id": "article-choose-style",
+      "description": "A montage of different yoga styles.",
+      "imageUrl": "https://picsum.photos/seed/yogachoice/400/250",
+      "imageHint": "yoga styles"
+    },
+    {
+      "id": "article-nutrition",
+      "description": "A colorful array of healthy fruits and vegetables.",
+      "imageUrl": "https://picsum.photos/seed/yoginutrition/400/250",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "article-chair-yoga",
+      "description": "A person doing a gentle stretch on an office chair.",
+      "imageUrl": "https://picsum.photos/seed/chairyoga/400/250",
+      "imageHint": "office yoga"
+    },
+    {
+      "id": "article-meditation-techniques",
+      "description": "A close-up of a person meditating peacefully.",
+      "imageUrl": "https://picsum.photos/seed/meditationtech/400/250",
+      "imageHint": "meditation close up"
     }
   ]
 }

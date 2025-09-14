@@ -42,26 +42,47 @@ export const poseOfTheDay = yogaPoses[0];
 
 export const communityArticles = [
   {
-    id: 'article-1',
-    title: 'The Best Foods for a Yogi',
-    excerpt: 'Discover the foods that will fuel your practice, calm your mind, and nourish your body from the inside out.',
-    author: 'Elena Voyce',
-    date: '2024-05-20',
+    id: 'article-beginner-tips',
+    title: 'Yoga Tips for Beginners',
+    excerpt: 'Just starting your yoga journey? Here are some essential tips to get you on the mat with confidence.',
+    author: 'YogaZen Team',
+    date: '2024-06-01',
   },
   {
-    id: 'article-2',
-    title: 'How to Create a Home Yoga Space',
-    excerpt: 'Turn any corner of your home into a sanctuary for your practice. Tips on creating a calm and inviting atmosphere.',
-    author: 'Samir Joshi',
-    date: '2024-05-18',
+    id: 'article-mindfulness',
+    title: 'Mindfulness Practices for Every Day',
+    excerpt: 'Discover simple ways to incorporate mindfulness into your daily routine for a calmer, more present life.',
+    author: 'YogaZen Team',
+    date: '2024-06-08',
   },
   {
-    id: 'article-3',
-    title: 'Mindfulness and Meditation Tips',
-    excerpt: 'Learn simple techniques to bring more mindfulness into your daily life and deepen your meditation practice.',
-    author: 'Aisha Khan',
-    date: '2024-05-15',
+    id: 'article-choose-style',
+    title: 'How to Choose Your Yoga Style',
+    excerpt: 'Vinyasa, Hatha, Restorative, oh my! A guide to finding the perfect yoga style for your personality and goals.',
+    author: 'YogaZen Team',
+    date: '2024-06-15',
   },
+  {
+    id: 'article-nutrition',
+    title: 'Nutrition for Yogis',
+    excerpt: 'Fuel your body and enhance your practice with these dietary tips designed for the modern yogi.',
+    author: 'YogaZen Team',
+    date: '2024-06-22',
+  },
+  {
+    id: 'article-chair-yoga',
+    title: 'Chair Yoga for Office Workers',
+    excerpt: 'Combat the effects of sitting all day with these simple yet effective yoga stretches you can do at your desk.',
+    author: 'YogaZen Team',
+    date: '2024-06-29',
+  },
+  {
+    id: 'article-meditation-techniques',
+    title: 'Meditation Techniques Explained',
+    excerpt: 'From breath awareness to visualization, we break down different meditation techniques to help you find your focus.',
+    author: 'YogaZen Team',
+    date: '2024-07-06',
+  }
 ];
 
 export const instructors = [
