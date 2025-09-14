@@ -24,7 +24,7 @@ export default function CommunityPage() {
               <Card key={article.id} className="flex flex-col group overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
                 {articleImage && (
                   <div className="overflow-hidden">
-                    <Link href="#" className="block">
+                    <Link href={`/community/${article.slug}`} className="block">
                       <Image
                         src={articleImage.imageUrl}
                         alt={articleImage.description}
@@ -39,7 +39,7 @@ export default function CommunityPage() {
                 <CardHeader>
                   <Badge variant="secondary" className="mb-2 w-fit">{article.date}</Badge>
                   <CardTitle className="font-headline text-2xl leading-tight">
-                    <Link href="#" className="hover:text-primary transition-colors">
+                    <Link href={`/community/${article.slug}`} className="hover:text-primary transition-colors">
                       {article.title}
                     </Link>
                   </CardTitle>
@@ -48,7 +48,7 @@ export default function CommunityPage() {
                   <p className="text-muted-foreground">{article.excerpt}</p>
                 </CardContent>
                 <CardFooter>
-                   <Link href="#" className="flex items-center text-sm font-semibold text-primary group-hover:underline">
+                   <Link href={`/community/${article.slug}`} className="flex items-center text-sm font-semibold text-primary group-hover:underline">
                       Read More <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </Link>
                 </CardFooter>
