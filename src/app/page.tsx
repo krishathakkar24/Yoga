@@ -9,6 +9,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   const poseImage = PlaceHolderImages.find(img => img.id === poseOfTheDay.id);
+  const seatedPosesImage = PlaceHolderImages.find(img => img.id === 'seated-yoga-poses');
 
   return (
     <div className="flex flex-col">
@@ -117,8 +118,30 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Yoga Styles */}
+      {/* Seated Yoga Poses Section */}
       <section className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4 text-center">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold mb-4">Seated Poses for Flexibility</h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-12">
+              Explore a variety of seated postures designed to increase flexibility in your hips, hamstrings, and spine. These poses are great for all levels and can be done anywhere.
+            </p>
+            {seatedPosesImage && (
+              <div className="max-w-5xl mx-auto">
+                <Image
+                  src={seatedPosesImage.imageUrl}
+                  alt={seatedPosesImage.description}
+                  width={1000}
+                  height={600}
+                  className="rounded-lg shadow-xl"
+                  data-ai-hint={seatedPosesImage.imageHint}
+                />
+              </div>
+            )}
+        </div>
+      </section>
+
+      {/* Yoga Styles */}
+      <section className="py-16 md:py-24 bg-secondary/50">
         <div className="container mx-auto px-4">
           <h2 className="text-center font-headline text-3xl md:text-4xl font-bold mb-12">
             Explore Yoga Styles

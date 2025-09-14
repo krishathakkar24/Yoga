@@ -114,6 +114,12 @@
       "description": "A desert landscape at sunset.",
       "imageUrl": "https://picsum.photos/seed/desertretreat/600/400",
       "imageHint": "desert sunset"
+    },
+    {
+      "id": "seated-yoga-poses",
+      "description": "A collection of seated yoga poses for flexibility.",
+      "imageUrl": "https://picsum.photos/seed/seatedposes/1000/600",
+      "imageHint": "yoga flexibility"
     }
   ]
 }
