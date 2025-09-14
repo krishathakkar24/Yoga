@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A woman doing yoga on a paddleboard at sunset.",
+      "imageUrl": "https://picsum.photos/seed/yogazenhero/1920/1080",
+      "imageHint": "yoga sunset"
+    },
+    {
+      "id": "what-is-yoga-1",
+      "description": "A person meditating in a calm, natural setting.",
+      "imageUrl": "https://picsum.photos/seed/yogameditation/600/600",
+      "imageHint": "meditation nature"
+    },
+     {
+      "id": "what-is-yoga-2",
+      "description": "Close up on hands in a yoga pose.",
+      "imageUrl": "https://picsum.photos/seed/yogahands/600/600",
+      "imageHint": "yoga hands"
+    },
+    {
+      "id": "pose-downward-dog",
+      "description": "A person in Downward-Facing Dog pose.",
+      "imageUrl": "https://picsum.photos/seed/downwarddog/600/400",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "pose-warrior-2",
+      "description": "A person in Warrior II pose.",
+      "imageUrl": "https://picsum.photos/seed/warrior2/600/400",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "pose-tree",
+      "description": "A person in Tree pose.",
+      "imageUrl": "https://picsum.photos/seed/treepose/600/400",
+      "imageHint": "yoga pose"
+    },
+    {
+      "id": "style-vinyasa",
+      "description": "A dynamic yoga flow.",
+      "imageUrl": "https://picsum.photos/seed/vinyasa/400/250",
+      "imageHint": "yoga flow"
+    },
+    {
+      "id": "style-hatha",
+      "description": "A person holding a basic yoga pose.",
+      "imageUrl": "https://picsum.photos/seed/hatha/400/250",
+      "imageHint": "yoga balance"
+    },
+    {
+      "id": "style-restorative",
+      "description": "A person relaxing in a restorative yoga pose with props.",
+      "imageUrl": "https://picsum.photos/seed/restorative/400/250",
+      "imageHint": "yoga relax"
+    },
+    {
+      "id": "article-1",
+      "description": "A healthy meal with fresh vegetables.",
+      "imageUrl": "https://picsum.photos/seed/yogafood/400/250",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "article-2",
+      "description": "A minimalist home yoga space.",
+      "imageUrl": "https://picsum.photos/seed/yogaspace/400/250",
+      "imageHint": "yoga space"
+    },
+    {
+      "id": "article-3",
+      "description": "A person practicing mindfulness outdoors.",
+      "imageUrl": "https://picsum.photos/seed/yogamindful/400/250",
+      "imageHint": "mindfulness meditation"
+    },
+    {
+      "id": "instructor-1",
+      "description": "Profile picture of a yoga instructor.",
+      "imageUrl": "https://picsum.photos/seed/instructor1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "instructor-2",
+      "description": "Profile picture of a yoga instructor.",
+      "imageUrl": "https://picsum.photos/seed/instructor2/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "instructor-3",
+      "description": "Profile picture of a yoga instructor.",
+      "imageUrl": "https://picsum.photos/seed/instructor3/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "instructor-4",
+      "description": "Profile picture of a yoga instructor.",
+      "imageUrl": "https://picsum.photos/seed/instructor4/100/100",
+      "imageHint": "woman smile"
+    }
+  ]
 }
