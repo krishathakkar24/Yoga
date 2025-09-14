@@ -20,6 +20,18 @@
       "imageHint": "yoga hands"
     },
     {
+      "id": "what-is-yoga-3",
+      "description": "A person stretching on a yoga mat.",
+      "imageUrl": "https://picsum.photos/seed/yogastretch/600/600",
+      "imageHint": "yoga stretch"
+    },
+    {
+      "id": "what-is-yoga-4",
+      "description": "A group of people in a yoga class.",
+      "imageUrl": "https://picsum.photos/seed/yogaclass/600/600",
+      "imageHint": "yoga class"
+    },
+    {
       "id": "pose-downward-dog",
       "description": "A person in Downward-Facing Dog pose.",
       "imageUrl": "https://picsum.photos/seed/downwarddog/600/400",
