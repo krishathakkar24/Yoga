@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { instructors, classSchedule } from '@/lib/data';
@@ -14,25 +15,11 @@ export default function DirectoryPage() {
   
   return (
     <div className="container mx-auto px-4 py-12">
-      <div className="text-center mb-12">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold">Find an Instructor</h1>
-        <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
-          Connect with certified yoga instructors in your area or online.
-        </p>
-      </div>
-
-      <div className="max-w-lg mx-auto mb-12">
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-          <Input placeholder="Search by name, style, or location..." className="pl-10" />
-        </div>
-      </div>
-      
       {/* Weekly Class Schedule Section */}
       <section className="mb-20">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold">Weekly Class Schedule</h2>
-          <p className="text-lg text-muted-foreground mt-2">Find and book your next class.</p>
+          <h1 className="font-headline text-4xl md:text-5xl font-bold">Class Schedule & Instructors</h1>
+          <p className="text-lg text-muted-foreground mt-2">Find and book your next class or connect with an instructor.</p>
         </div>
         <Tabs defaultValue="Monday" className="w-full">
           <TabsList className="grid w-full grid-cols-3 md:grid-cols-7 mb-6">
@@ -61,7 +48,7 @@ export default function DirectoryPage() {
                           {instructor && (
                             <div className="flex items-center gap-2 text-muted-foreground">
                               <Calendar className="w-4 h-4" />
-                              <span>{instructor.name}</span>
+                              <span>with {instructor.name}</span>
                             </div>
                           )}
                            <Button className="w-full mt-2">Book Now</Button>
@@ -80,6 +67,20 @@ export default function DirectoryPage() {
         </Tabs>
       </section>
 
+       <div className="text-center mb-12">
+        <h2 className="font-headline text-3xl md:text-4xl font-bold">Find an Instructor</h2>
+        <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
+          Connect with certified yoga instructors in your area or online.
+        </p>
+      </div>
+
+      <div className="max-w-lg mx-auto mb-12">
+        <div className="relative">
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+          <Input placeholder="Search by name, style, or location..." className="pl-10" />
+        </div>
+      </div>
+      
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
         {instructors.map((instructor) => {
           const instructorImage = PlaceHolderImages.find((img) => img.id === instructor.id);
