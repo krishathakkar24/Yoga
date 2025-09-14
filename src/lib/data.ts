@@ -91,6 +91,23 @@ export const instructors = [
   },
 ];
 
+export const classSchedule = [
+  { id: 'c1', className: 'Sunrise Vinyasa', instructorId: 'instructor-1', dayOfWeek: 'Monday', time: '7:00 AM - 8:00 AM', style: 'Vinyasa' },
+  { id: 'c2', className: 'Gentle Hatha', instructorId: 'instructor-2', dayOfWeek: 'Monday', time: '10:00 AM - 11:00 AM', style: 'Hatha' },
+  { id: 'c3', className: 'Power Yoga', instructorId: 'instructor-4', dayOfWeek: 'Monday', time: '6:00 PM - 7:00 PM', style: 'Power Yoga' },
+  { id: 'c4', className: 'Flow & Restore', instructorId: 'instructor-1', dayOfWeek: 'Tuesday', time: '9:00 AM - 10:00 AM', style: 'Vinyasa' },
+  { id: 'c5', className: 'Yin & Meditation', instructorId: 'instructor-3', dayOfWeek: 'Tuesday', time: '7:00 PM - 8:15 PM', style: 'Yin' },
+  { id: 'c6', className: 'Morning Ashtanga', instructorId: 'instructor-4', dayOfWeek: 'Wednesday', time: '6:30 AM - 8:00 AM', style: 'Ashtanga' },
+  { id: 'c7', className: 'Restorative Yoga', instructorId: 'instructor-2', dayOfWeek: 'Wednesday', time: '5:30 PM - 6:30 PM', style: 'Restorative' },
+  { id: 'c8', className: 'Vinyasa Level 2', instructorId: 'instructor-1', dayOfWeek: 'Thursday', time: '6:00 PM - 7:15 PM', style: 'Vinyasa' },
+  { id: 'c9', className: 'Deep Stretch Yin', instructorId: 'instructor-3', dayOfWeek: 'Thursday', time: '7:30 PM - 8:30 PM', style: 'Yin' },
+  { id: 'c10', className: 'Foundation Hatha', instructorId: 'instructor-2', dayOfWeek: 'Friday', time: '10:00 AM - 11:00 AM', style: 'Hatha' },
+  { id: 'c11', className: 'Happy Hour Flow', instructorId: 'instructor-4', dayOfWeek: 'Friday', time: '5:00 PM - 6:00 PM', style: 'Vinyasa' },
+  { id: 'c12', className: 'Weekend Warrior Vinyasa', instructorId: 'instructor-1', dayOfWeek: 'Saturday', time: '9:30 AM - 10:45 AM', style: 'Vinyasa' },
+  { id: 'c13', className: 'Community Class', instructorId: 'instructor-4', dayOfWeek: 'Saturday', time: '11:00 AM - 12:00 PM', style: 'All Levels' },
+  { id: 'c14', className: 'Sunday Deep Relaxation', instructorId: 'instructor-2', dayOfWeek: 'Sunday', time: '4:00 PM - 5:15 PM', style: 'Restorative' },
+];
+
 export const yogaRetreats = [
   {
     id: 'retreat-bali',

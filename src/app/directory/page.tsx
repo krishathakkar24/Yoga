@@ -1,14 +1,17 @@
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { instructors } from '@/lib/data';
+import { instructors, classSchedule } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { MapPin, Search } from 'lucide-react';
+import { MapPin, Search, Clock, Calendar } from 'lucide-react';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export default function DirectoryPage() {
+  const daysOfWeek = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+  
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="text-center mb-12">
@@ -24,6 +27,58 @@ export default function DirectoryPage() {
           <Input placeholder="Search by name, style, or location..." className="pl-10" />
         </div>
       </div>
+      
+      {/* Weekly Class Schedule Section */}
+      <section className="mb-20">
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold">Weekly Class Schedule</h2>
+          <p className="text-lg text-muted-foreground mt-2">Find and book your next class.</p>
+        </div>
+        <Tabs defaultValue="Monday" className="w-full">
+          <TabsList className="grid w-full grid-cols-3 md:grid-cols-7 mb-6">
+            {daysOfWeek.map(day => (
+              <TabsTrigger key={day} value={day}>{day}</TabsTrigger>
+            ))}
+          </TabsList>
+          {daysOfWeek.map(day => (
+            <TabsContent key={day} value={day}>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {classSchedule
+                  .filter(c => c.dayOfWeek === day)
+                  .map(classInfo => {
+                    const instructor = instructors.find(i => i.id === classInfo.instructorId);
+                    return (
+                      <Card key={classInfo.id} className="shadow-md">
+                        <CardHeader>
+                          <CardTitle className="font-headline text-xl">{classInfo.className}</CardTitle>
+                          <p className="text-sm text-primary font-semibold">{classInfo.style}</p>
+                        </CardHeader>
+                        <CardContent className="space-y-3">
+                          <div className="flex items-center gap-2 text-muted-foreground">
+                            <Clock className="w-4 h-4" />
+                            <span>{classInfo.time}</span>
+                          </div>
+                          {instructor && (
+                            <div className="flex items-center gap-2 text-muted-foreground">
+                              <Calendar className="w-4 h-4" />
+                              <span>{instructor.name}</span>
+                            </div>
+                          )}
+                           <Button className="w-full mt-2">Book Now</Button>
+                        </CardContent>
+                      </Card>
+                    );
+                  })}
+                 {classSchedule.filter(c => c.dayOfWeek === day).length === 0 && (
+                    <div className="md:col-span-2 lg:col-span-3 text-center text-muted-foreground py-10">
+                        No classes scheduled for {day}.
+                    </div>
+                )}
+              </div>
+            </TabsContent>
+          ))}
+        </Tabs>
+      </section>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
         {instructors.map((instructor) => {
