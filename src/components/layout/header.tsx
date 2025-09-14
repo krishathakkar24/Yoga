@@ -16,6 +16,7 @@ const navLinks = [
   { href: '/flow-suggester', label: 'Flow Suggester' },
   { href: '/community', label: 'Community' },
   { href: '/directory', label: 'Directory' },
+  { href: '/retreats', label: 'Retreats' },
 ];
 
 export function Header() {

@@ -1,3 +1,4 @@
+
 export const yogaStyles = [
   {
     id: 'style-vinyasa',
@@ -88,4 +89,55 @@ export const instructors = [
     location: 'Austin, TX',
     styles: ['Ashtanga', 'Vinyasa'],
   },
+];
+
+export const yogaRetreats = [
+  {
+    id: 'retreat-bali',
+    title: 'Bali Bliss Yoga & Meditation Retreat',
+    location: 'Ubud, Bali',
+    date: 'October 15-22, 2024',
+    price: 2500,
+    tags: ['Retreat', 'Meditation', 'Vinyasa'],
+    description: 'Escape to the spiritual heart of Bali for a 7-day immersion into yoga, meditation, and culture. Reconnect with yourself amidst lush rice paddies and serene temples.',
+    itinerary: [
+      'Daily Vinyasa & Yin Yoga Sessions',
+      'Guided Meditations and Pranayama',
+      'Balinese cultural workshops',
+      'Healthy, locally-sourced organic meals',
+      'Excursion to Tirta Empul water temple',
+    ]
+  },
+  {
+    id: 'workshop-inversions',
+    title: 'Inversion & Arm Balance Workshop',
+    location: 'Online',
+    date: 'September 5, 2024',
+    price: 75,
+    tags: ['Workshop', 'Advanced', 'Online'],
+    description: 'Flip your perspective in this 3-hour online workshop! We will break down the fundamentals of inversions like headstands and arm balances like crow pose in a safe and accessible way.',
+    itinerary: [
+      'Warm-up and core strengthening drills',
+      'Step-by-step breakdown of key poses',
+      'Partner exercises and spotter training (for in-person)',
+      'Techniques for building confidence and overcoming fear',
+      'Q&A Session',
+    ]
+  },
+  {
+    id: 'retreat-desert',
+    title: 'Desert Oasis Restorative Getaway',
+    location: 'Joshua Tree, CA',
+    date: 'November 1-4, 2024',
+    price: 1800,
+    tags: ['Retreat', 'Restorative', 'Nature'],
+    description: 'Join us for a weekend of deep rest and rejuvenation under the expansive desert sky. This retreat focuses on restorative yoga, sound baths, and stargazing to reset your nervous system.',
+    itinerary: [
+      'Gentle & Restorative Yoga Practices',
+      'Crystal Bowl Sound Baths',
+      'Guided Stargazing and Night Walks',
+      'Silent Reflection and Journaling time',
+      'Nourishing vegetarian cuisine',
+    ]
+  }
 ];

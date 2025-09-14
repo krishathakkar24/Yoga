@@ -1,3 +1,4 @@
+
 {
   "placeholderImages": [
     {
@@ -95,6 +96,24 @@
       "description": "Profile picture of a yoga instructor.",
       "imageUrl": "https://picsum.photos/seed/instructor4/100/100",
       "imageHint": "woman smile"
+    },
+    {
+      "id": "retreat-bali",
+      "description": "Lush rice paddies in Bali.",
+      "imageUrl": "https://picsum.photos/seed/baliretreat/600/400",
+      "imageHint": "bali rice paddies"
+    },
+    {
+      "id": "workshop-inversions",
+      "description": "Someone doing a yoga inversion.",
+      "imageUrl": "https://picsum.photos/seed/inversionworkshop/600/400",
+      "imageHint": "yoga inversion"
+    },
+    {
+      "id": "retreat-desert",
+      "description": "A desert landscape at sunset.",
+      "imageUrl": "https://picsum.photos/seed/desertretreat/600/400",
+      "imageHint": "desert sunset"
     }
   ]
 }
