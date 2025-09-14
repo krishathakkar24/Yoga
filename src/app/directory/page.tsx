@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { MapPin, Search, Clock, Calendar, Sparkles } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import Link from 'next/link';
 
 export default function DirectoryPage() {
   const daysOfWeek = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -75,7 +76,9 @@ export default function DirectoryPage() {
           <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
             Subscribe to YogaZen Premium to get exclusive access to live classes, personalized plans, and our full library of guided meditations.
           </p>
-          <Button size="lg" className="mt-6">Subscribe Now</Button>
+          <Button size="lg" className="mt-6" asChild>
+            <Link href="/pricing">View Plans</Link>
+          </Button>
         </Card>
       </section>
 
