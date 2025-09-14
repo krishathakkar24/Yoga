@@ -7,21 +7,50 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { MapPin, Search, Clock, Calendar, Sparkles } from 'lucide-react';
+import { MapPin, Search, Clock, Calendar, Sparkles, Flame, Zap } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import Link from 'next/link';
+import { Separator } from '@/components/ui/separator';
 
 export default function DirectoryPage() {
   const daysOfWeek = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
   
   return (
     <div className="container mx-auto px-4 py-12">
-      {/* Weekly Class Schedule Section */}
-      <section className="mb-20">
         <div className="text-center mb-12">
           <h1 className="font-headline text-4xl md:text-5xl font-bold">Class Schedule & Instructors</h1>
           <p className="text-lg text-muted-foreground mt-2">Find and book your next class or connect with an instructor.</p>
         </div>
+
+      {/* Stats Section */}
+      <section className="mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <Card className="shadow-lg">
+                <CardHeader className="flex flex-row items-center justify-between pb-2">
+                    <CardTitle className="text-sm font-medium">Your Practice Streak</CardTitle>
+                    <Flame className="w-5 h-5 text-primary" />
+                </CardHeader>
+                <CardContent>
+                    <div className="text-3xl font-bold">12 Days</div>
+                    <p className="text-xs text-muted-foreground">Keep it up! Consistency is key.</p>
+                </CardContent>
+            </Card>
+             <Card className="shadow-lg">
+                <CardHeader className="flex flex-row items-center justify-between pb-2">
+                    <CardTitle className="text-sm font-medium">Recent Session Summary</CardTitle>
+                    <Zap className="w-5 h-5 text-primary" />
+                </CardHeader>
+                <CardContent>
+                    <div className="text-3xl font-bold">250 kcal</div>
+                    <p className="text-xs text-muted-foreground">From your 60-minute Vinyasa flow</p>
+                </CardContent>
+            </Card>
+        </div>
+      </section>
+
+      {/* Weekly Class Schedule Section */}
+      <section className="mb-20">
+        <h2 className="font-headline text-3xl md:text-4xl font-bold text-center mb-8">Weekly Class Schedule</h2>
         <Tabs defaultValue="Monday" className="w-full">
           <TabsList className="grid w-full grid-cols-3 md:grid-cols-7 mb-6">
             {daysOfWeek.map(day => (
