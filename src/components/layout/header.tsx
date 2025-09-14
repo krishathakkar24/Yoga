@@ -12,10 +12,11 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/', label: 'About' },
-  { href: '/', label: 'Schedule' },
-  { href: '/', label: 'Pricing' },
-  { href: '/directory', label: 'Instructors' },
+  { href: '/flow-suggester', label: 'AI Suggester' },
+  { href: '/pose-analysis', label: 'Pose Analysis' },
+  { href: '/directory', label: 'Directory' },
+  { href: '/community', label: 'Community' },
+  { href: '/retreats', label: 'Retreats' },
 ];
 
 export function Header() {
@@ -53,7 +54,7 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <Button asChild>
-            <Link href="#">Book a Class</Link>
+            <Link href="#">Sign Up</Link>
           </Button>
 
           {/* Mobile Navigation */}
