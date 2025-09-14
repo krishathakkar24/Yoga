@@ -31,7 +31,7 @@ export function Header() {
       className={cn(
         'transition-colors hover:text-primary',
         pathname === href ? 'text-primary font-semibold' : 'text-muted-foreground',
-        isMobile ? 'text-lg font-medium p-2' : 'text-sm font-medium'
+        isMobile ? 'block text-lg font-medium p-2' : 'text-sm font-medium'
       )}
     >
       {label}
@@ -54,8 +54,11 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+           <Button variant="ghost" asChild>
+            <Link href="/login">Login</Link>
+          </Button>
           <Button asChild>
-            <Link href="#">Sign Up</Link>
+            <Link href="/login">Sign Up</Link>
           </Button>
 
           {/* Mobile Navigation */}
