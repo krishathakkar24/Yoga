@@ -7,7 +7,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { MapPin, Search, Clock, Calendar } from 'lucide-react';
+import { MapPin, Search, Clock, Calendar, Sparkles } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export default function DirectoryPage() {
@@ -65,6 +65,18 @@ export default function DirectoryPage() {
             </TabsContent>
           ))}
         </Tabs>
+      </section>
+
+      {/* Subscription Section */}
+      <section className="mb-20">
+        <Card className="bg-primary/10 border-primary/20 text-center p-8 md:p-12 shadow-lg">
+          <Sparkles className="w-12 h-12 text-primary mx-auto mb-4" />
+          <h2 className="font-headline text-3xl md:text-4xl font-bold">Unlock Your Full Potential</h2>
+          <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
+            Subscribe to YogaZen Premium to get exclusive access to live classes, personalized plans, and our full library of guided meditations.
+          </p>
+          <Button size="lg" className="mt-6">Subscribe Now</Button>
+        </Card>
       </section>
 
        <div className="text-center mb-12">

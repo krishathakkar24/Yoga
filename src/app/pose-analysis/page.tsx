@@ -8,6 +8,8 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { useToast } from '@/hooks/use-toast';
 import { yogaPoses } from '@/lib/data';
 import { Loader, Camera, Sparkles, VideoOff, AlertTriangle } from 'lucide-react';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
 
 type Feedback = {
   feedback: string;
@@ -136,27 +138,39 @@ export default function PoseAnalysisPage() {
             </div>
             <canvas ref={canvasRef} className="hidden"></canvas>
             
-            <div className="flex flex-col sm:flex-row gap-4 mt-6">
-              <Select value={selectedPose} onValueChange={setSelectedPose}>
-                <SelectTrigger className="w-full sm:w-[240px]">
-                  <SelectValue placeholder="Select a pose" />
-                </SelectTrigger>
-                <SelectContent>
-                  {yogaPoses.map((pose) => (
-                    <SelectItem key={pose.id} value={pose.name}>
-                      {pose.name}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-              <Button onClick={handleAnalyze} disabled={isLoading || !isCameraReady} className="w-full sm:flex-1">
-                {isLoading ? (
-                  <Loader className="animate-spin mr-2" />
-                ) : (
-                  <Camera className="mr-2" />
-                )}
-                Analyze Pose
-              </Button>
+            <div className="space-y-4 mt-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                 <div>
+                    <Label htmlFor="weight">Weight (kg)</Label>
+                    <Input id="weight" type="number" placeholder="e.g., 65" />
+                  </div>
+                  <div>
+                    <Label htmlFor="height">Height (cm)</Label>
+                    <Input id="height" type="number" placeholder="e.g., 170" />
+                  </div>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Select value={selectedPose} onValueChange={setSelectedPose}>
+                  <SelectTrigger className="w-full sm:w-auto sm:flex-grow">
+                    <SelectValue placeholder="Select a pose" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {yogaPoses.map((pose) => (
+                      <SelectItem key={pose.id} value={pose.name}>
+                        {pose.name}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+                <Button onClick={handleAnalyze} disabled={isLoading || !isCameraReady} className="w-full sm:flex-1">
+                  {isLoading ? (
+                    <Loader className="animate-spin mr-2" />
+                  ) : (
+                    <Camera className="mr-2" />
+                  )}
+                  Analyze Pose
+                </Button>
+              </div>
             </div>
           </CardContent>
         </Card>
