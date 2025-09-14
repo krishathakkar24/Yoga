@@ -12,7 +12,7 @@ export default function DirectoryPage() {
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="text-center mb-12">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold">Find an Instructor</h1>
+        <h1 className="font-headline text-4xl md:text-5xl font-bold">Instructors</h1>
         <p className="text-lg text-muted-foreground mt-2 max-w-2xl mx-auto">
           Connect with certified yoga instructors in your area or online.
         </p>
